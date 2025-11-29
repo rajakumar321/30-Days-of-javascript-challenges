@@ -1,0 +1,1 @@
+// var ,let and const is the variable of javascript
